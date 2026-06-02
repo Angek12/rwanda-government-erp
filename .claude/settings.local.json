@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"c:\\\\projectsne\\\\java\\\\java\\\\\")",
+      "Read(//c/projectsne/java/**)",
+      "PowerShell(Get-Command mvn -ErrorAction SilentlyContinue)",
+      "PowerShell($env:PATH)",
+      "PowerShell($mvnPath = Get-ChildItem \"C:\\\\Program Files\\\\JetBrains\\\\IntelliJ IDEA 2024.3.2.1\\\\plugins\\\\maven\\\\lib\\\\maven3\\\\bin\\\\\" -ErrorAction SilentlyContinue | Where-Object { $_.Name -eq \"mvn.cmd\" }; $mvnPath.FullName)"
+    ]
+  }
+}
